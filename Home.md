@@ -5,7 +5,7 @@ INFO
 https://www.figma.com/file/Gh6EUEXQEBeVnNui5B8ZCc/Платформа-для-ПО%2FАкселератор?type=design&node-id=0-1&mode=design&t=zS8Ym5SReInPBGM6-0
 
 2) Swagger
-http://api.softplat.acceleratorpracticum.ru/swagger-ui/#/
+https://api.softplat.ru/swagger-ui/#/
 
 3) Доска
 https://github.com/orgs/software-sales-and-installations/projects/1/views/5
